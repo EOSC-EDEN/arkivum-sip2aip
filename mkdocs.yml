@@ -1,0 +1,45 @@
+site_name: Arkivum SIP2AIP Factory
+site_description: Planned AIP generation and retrieval through the Arkivum EDEN Wrapper.
+site_url: https://eosc-eden.github.io/arkivum-sip2aip/
+repo_url: https://github.com/EOSC-EDEN/arkivum-sip2aip
+docs_dir: docs
+exclude_docs: |
+  casts/
+  requirements.txt
+  Dockerfile
+
+plugins:
+  - search
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    not_found: warn
+    anchors: warn
+
+nav:
+  - Home: index.md
+  - Reference:
+      - Service access and availability: reference/service-access.md
+  - Specification: specification.md
