@@ -1,10 +1,11 @@
 # Arkivum SIP2AIP Factory
 
-**Under development.** Planned AIP generation and retrieval through the Arkivum EDEN Wrapper.
+**This service is under development and is not currently available** 
 
-Planned Wrapper service location: `<wrapper-base-url>/sip2aip`. The standalone service is not yet available.
+The Arkivum SIP2AIP Factory will be an implementation of the EOSC EDEN SIP2AIP specification. The Arkivum SIP2AIP service will take a Submission Information Package (SIP) as input and will return an Archive Information Package (AIP) as output. 
 
-- [Documentation site](https://eosc-eden.github.io/arkivum-sip2aip/)
-- [Shared Arkivum EDEN Wrapper documentation](https://github.com/EOSC-EDEN/wp2-arkivum-eden-wrapper)
+The Arkivum SIP2AIP Factory will be accessible through the [Arkivum EOSC EDEN Wrapper](https://github.com/EOSC-EDEN/wp2-arkivum-eden-wrapper). 
 
-This repository contains service documentation. Tutorials and complete API references will be added following implementation and testing.
+The Arkivum SIP2AIP Factory is not yet available for use.
+
+
