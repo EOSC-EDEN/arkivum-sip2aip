@@ -1,15 +1,11 @@
-# Service access and availability
+# Arkivum SIP2AIP Service: Access and Availability
 
 | Item | Status |
 | --- | --- |
-| Standalone SIP2AIP | Under development |
+| Arkivum SIP2AIP service | Under development |
 | Planned Wrapper service location | `<wrapper-base-url>/sip2aip` |
-| Registration and authentication | Shared Arkivum EDEN Wrapper |
-| AIP generation and retrieval | Planned |
-| REST request and output contract | To be published after implementation |
+| Authentication and access | Arkivum EDEN Wrapper |
 
-The Wrapper is being reorganised to expose its services under separate service-specific paths. The planned SIP2AIP route is relative to the assigned Wrapper base URL; it does not yet define the submission or download endpoints.
+EDEN project partners will be able to request access to the Arkivum SIP2AIP service when available by following the process described for the [Arkivum EDEN Wrapper](https://github.com/EOSC-EDEN/wp2-arkivum-eden-wrapper).
 
-For account registration and access information, consult the [shared Wrapper documentation](https://github.com/EOSC-EDEN/wp2-arkivum-eden-wrapper).
-
-Submission requirements, generation and retrieval tutorials, applicable package specifications, API reference, status information and example results will be published once the service is implemented and tested. No SIP submission or AIP download example is currently provided.
+Submission requirements, AIP generation and retrieval tutorials, applicable package specifications, API reference, status information and example results will all be published once the service is implemented and tested. 
