@@ -1,11 +1,10 @@
 # Arkivum SIP2AIP Factory
 
-The SIP2AIP Factory will implement AIP generation and retrieval through the Arkivum EDEN Wrapper, based on the EDEN SIP2AIP specification.
+The Arkivum SIP2AIP Factory will implement AIP generation and retrieval through the Arkivum EDEN Wrapper and will be based on the EDEN SIP2AIP specification.
 
-A Submission Information Package (SIP) contains the material submitted for ingest. An Archival Information Package (AIP) is the package intended for archival preservation.
+The Arkivum SIP2AIP service will allow a Submission Information Package (SIP) that contains content submitted for ingest to be processed into an Archival Information Package (AIP) that contains the content in a form suitable for long-term preservation.
 
-!!! note "Under development"
-    The standalone Arkivum SIP2AIP service is not yet available. The planned service location is `<wrapper-base-url>/sip2aip`. This is a future service route, not a currently callable conversion API.
+The Arkivum SIP2AIP service is currently under development and is not yet available. 
 
 ## Planned functionality
 
